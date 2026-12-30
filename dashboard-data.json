@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T22:16:05.772Z",
+  "updatedAt": "2026-12-30T22:29:51.347Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Working",
-      "summary": "16 leads tracked: 5 specialist pitches sent, 4 ready and 7 on hold including 6 active project requests. No replies. Daily target 60.",
+      "summary": "18 leads tracked: 5 specialist pitches sent, 6 ready and 7 on hold including 6 active project requests. No replies. Daily target 60.",
       "next": "Send verified pitches during business hours; seek eligible active project routes."
     },
     {
@@ -737,6 +737,18 @@
       "status": "On hold",
       "date": "2026-12-31",
       "role": "Website completion and conversion optimization"
+    },
+    {
+      "company": "Nebula Physio and Wellbeing Ltd",
+      "category": "Clinics",
+      "status": "Ready",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Bakewell Physiotherapy Group Ltd",
+      "category": "Clinics",
+      "status": "Ready",
+      "date": "2026-12-31"
     }
   ],
   "metrics": {
@@ -746,7 +758,7 @@
     "acknowledgments": 3,
     "interviews": 0,
     "clientSent": 5,
-    "clientLeads": 16,
+    "clientLeads": 18,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 2,
