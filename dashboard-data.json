@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T20:22:16.416Z",
+  "updatedAt": "2026-12-30T20:42:27.068Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Working",
-      "summary": "5 specialist pitches sent; 6 leads tracked. Daily target: 30 specialist + 30 general clients, prioritizing active project requests.",
-      "next": "Research verified demand and prepare tailored proposals."
+      "summary": "5 specialist pitches sent; 6 leads tracked. Daily target: 30 specialist + 30 general clients; prioritize 20–30 active buyer project requests.",
+      "next": "Research verified demand, prepare tailored proposals; track actual sends."
     },
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "84 opportunities tracked; 34 formal applications and 7 inquiries sent; 3 acknowledgments; no interviews.",
+      "summary": "84 opportunities tracked; 34 formal applications, 7 inquiries, 3 acknowledgments; no interviews.",
       "next": "Review targeted roles and monitor replies."
     },
     {
       "name": "Forge portfolio redesign",
       "status": "Completed",
-      "summary": "Premium visual refresh deployed and tested.",
-      "next": "Complete."
+      "summary": "Original screenshot color and quality updates, plus localized Cinematic avatar cursor movement, live and verified.",
+      "next": "Complete; review live portfolio."
     },
     {
       "name": "POS implementation restart",
@@ -34,9 +34,9 @@
     },
     {
       "name": "Chotu Tracker public dashboard",
-      "status": "Working",
-      "summary": "Public-safe portal in development.",
-      "next": "Verify hosting and automatic refresh."
+      "status": "Completed",
+      "summary": "Public-safe portal deployed; third Active Project Requests tab added.",
+      "next": "15-minute scheduled snapshot refresh."
     },
     {
       "name": "Paused task",
@@ -372,7 +372,7 @@
       "company": "Fyno Technologies",
       "category": "Internships",
       "role": "Flutter / Mobile internship expression of interest",
-      "status": "Sent",
+      "status": "Inquiry sent",
       "date": "2026-12-30"
     },
     {
@@ -463,14 +463,14 @@
       "company": "Hermosso",
       "category": "Client Projects",
       "role": "Frontend Developer (project-based)",
-      "status": "Sent",
+      "status": "Inquiry sent",
       "date": "2026-12-30"
     },
     {
       "company": "So Design Online",
       "category": "Client Projects",
       "role": "Frontend Developer (contract/project-based)",
-      "status": "Sent",
+      "status": "Inquiry sent",
       "date": "2026-12-30"
     },
     {
@@ -690,5 +690,5 @@
       "activeRequests": 20
     }
   },
-  "notice": "Public-safe progress summary. Contact details, private correspondence, evidence links, and notes remain in the private tracker."
+  "notice": "Public-safe progress summary. Contact details, private correspondence, source links, and notes remain in the private tracker."
 }
