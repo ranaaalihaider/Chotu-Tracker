@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T21:33:37.639Z",
+  "updatedAt": "2026-12-30T21:45:46.311Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -17,14 +17,14 @@
     {
       "name": "Forge portfolio redesign",
       "status": "Working",
-      "summary": "Genuine 3D Cinematic avatar and screenshot corrections live. Refining avatar likeness.",
-      "next": "Compare rendered appearance and movement before publishing the refinement."
+      "summary": "3D avatar likeness refinement built and tested, including independent gaze.",
+      "next": "Verify hosting rollout before completion."
     },
     {
       "name": "POS implementation restart",
-      "status": "Completed",
-      "summary": "Resumed development turn completed locally; tests, build and lint passed.",
-      "next": "Local review; no production deployment."
+      "status": "Working",
+      "summary": "Previous development turn completed locally. A later implementation turn stopped; continuation scheduled.",
+      "next": "Resume existing implementation and verify result."
     },
     {
       "name": "Visual task dashboard",
