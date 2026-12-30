@@ -1,0 +1,694 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-30T20:22:16.416Z",
+  "tasks": [
+    {
+      "name": "International client outreach",
+      "status": "Working",
+      "summary": "5 specialist pitches sent; 6 leads tracked. Daily target: 30 specialist + 30 general clients, prioritizing active project requests.",
+      "next": "Research verified demand and prepare tailored proposals."
+    },
+    {
+      "name": "Job and internship applications",
+      "status": "Working",
+      "summary": "84 opportunities tracked; 34 formal applications and 7 inquiries sent; 3 acknowledgments; no interviews.",
+      "next": "Review targeted roles and monitor replies."
+    },
+    {
+      "name": "Forge portfolio redesign",
+      "status": "Completed",
+      "summary": "Premium visual refresh deployed and tested.",
+      "next": "Complete."
+    },
+    {
+      "name": "POS implementation restart",
+      "status": "Completed",
+      "summary": "Resumed development turn completed locally; tests, build and lint passed.",
+      "next": "Local review; no production deployment."
+    },
+    {
+      "name": "Visual task dashboard",
+      "status": "Completed",
+      "summary": "Private dashboard active.",
+      "next": "Automatic refresh."
+    },
+    {
+      "name": "Chotu Tracker public dashboard",
+      "status": "Working",
+      "summary": "Public-safe portal in development.",
+      "next": "Verify hosting and automatic refresh."
+    },
+    {
+      "name": "Paused task",
+      "status": "Stopped",
+      "summary": "Stopped at owner request.",
+      "next": "No further action."
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Peham",
+      "category": "Internships",
+      "role": "Software Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "H&B Software Solutions",
+      "category": "Internships",
+      "role": "Full Stack Intern",
+      "status": "Closed",
+      "date": ""
+    },
+    {
+      "company": "H&B Software Solutions",
+      "category": "Internships",
+      "role": "Mobile App Developer Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "H&B Software Solutions",
+      "category": "Internships",
+      "role": "AI Intern",
+      "status": "Closed",
+      "date": ""
+    },
+    {
+      "company": "Full Stack Zone",
+      "category": "Internships",
+      "role": "Flutter & MERN Intern",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "ContentStudio",
+      "category": "Jobs",
+      "role": "Junior Full Stack Developer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Kodifly",
+      "category": "Internships",
+      "role": "Graduate Program 2027 – AI Software Engineer",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "ImagineArt",
+      "category": "Internships",
+      "role": "Class of 2027 Engineering Graduate Programme",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "ImagineArt",
+      "category": "Internships",
+      "role": "Product Intern",
+      "status": "Acknowledged",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Cowlar Design Studio",
+      "category": "Internships",
+      "role": "COMSATS Islamabad Hiring Pathway",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Contour Software",
+      "category": "Internships",
+      "role": "SQA Trainee",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Contour Software",
+      "category": "Internships",
+      "role": "Trainee Software Developer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "TuringTech",
+      "category": "Jobs",
+      "role": "Entry-Level Full Stack Developer (MERN)",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "AIOTAC",
+      "category": "Jobs",
+      "role": "Junior Software Engineer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Vizz Web Solutions",
+      "category": "Internships",
+      "role": "Node.js Intern",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "AAQSOLS",
+      "category": "Internships",
+      "role": "QA Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "AAQSOLS",
+      "category": "Internships",
+      "role": "Software Development Intern",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "E-strats",
+      "category": "Internships",
+      "role": "MERN Stack Developer Intern",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "Aricrypta",
+      "category": "Internships",
+      "role": "PHP Laravel Developer Internship",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "MTBC",
+      "category": "Jobs",
+      "role": "Software Engineer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Genifem",
+      "category": "Internships",
+      "role": "Software Engineering Intern",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Falcon X Innovations",
+      "category": "Internships",
+      "role": "Mobile Development Internship",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Aivora Vibe",
+      "category": "Internships",
+      "role": "DevOps / Cloud Automation Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Canonical",
+      "category": "International Opportunities",
+      "role": "Graduate Software Engineer 2026/27",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "5YBER",
+      "category": "Internships",
+      "role": "Full-Stack Engineer Internship",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "5YBER",
+      "category": "Internships",
+      "role": "Mobile Engineer Internship",
+      "status": "Closed",
+      "date": ""
+    },
+    {
+      "company": "5YBER",
+      "category": "Internships",
+      "role": "DevOps & Cloud Engineer Internship",
+      "status": "Closed",
+      "date": ""
+    },
+    {
+      "company": "Diverta",
+      "category": "International Opportunities",
+      "role": "Global Full-Stack Internship 2027",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "HENNGE",
+      "category": "International Opportunities",
+      "role": "Global Internship Program - Full Stack 2027",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Leading Edge",
+      "category": "Jobs",
+      "role": "Junior Flutter Developer",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "CloudLab Technologies",
+      "category": "Jobs",
+      "role": "Junior Full-Stack Engineer",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Codexa Soft",
+      "category": "Internships",
+      "role": "Software Development Intern",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "LLMP",
+      "category": "Internships",
+      "role": "Software Engineer Intern (Full Stack)",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Systemapic",
+      "category": "Internships",
+      "role": "Software Development Trainee",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "Excel Developers",
+      "category": "Jobs",
+      "role": "Entry-Level Laravel Developer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Aivora Vibe",
+      "category": "Internships",
+      "role": "Web Development Intern",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "LLMP",
+      "category": "Jobs",
+      "role": "Software Engineer (Full Stack)",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Canonical",
+      "category": "International Opportunities",
+      "role": "Junior Ubuntu Software Engineer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Mentix Softwares",
+      "category": "Internships",
+      "role": "Software Development Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Nexivo Technologies",
+      "category": "Internships",
+      "role": "Software Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "U Devs",
+      "category": "Internships",
+      "role": "Frontend Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Humaitec",
+      "category": "Internships",
+      "role": "Software & Web Development Intern",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "360dialog",
+      "category": "International Opportunities",
+      "role": "Junior Software Engineer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Softwire",
+      "category": "International Opportunities",
+      "role": "Graduate Consultant Software Engineer 2027",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "Dynamic Developers",
+      "category": "Internships",
+      "role": "Paid Flutter App Developer Internship",
+      "status": "Delivery failed",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "TrendBricks",
+      "category": "Internships",
+      "role": "Paid Software Engineering Internship",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Fyno Technologies",
+      "category": "Internships",
+      "role": "Flutter / Mobile internship expression of interest",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "The Real Logic",
+      "category": "Internships",
+      "role": "Web / Mobile / ERP Software Development Internship",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Park Heights Renaissance",
+      "category": "Client Projects",
+      "role": "Campaign-style WordPress website RFP",
+      "status": "Inquiry sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Make Every Woman Count",
+      "category": "Client Projects",
+      "role": "Website design and development consultancy",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "WeProms Digital",
+      "category": "Client Projects",
+      "role": "Frontend Developer (remote contract)",
+      "status": "Inquiry sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Anderson Collaborative",
+      "category": "Client Projects",
+      "role": "Remote Contractor, web/automation or Meta ads",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Zentric Solutions",
+      "category": "Jobs",
+      "role": "Flutter Developer",
+      "status": "Researching",
+      "date": ""
+    },
+    {
+      "company": "Dreamshift",
+      "category": "International Opportunities",
+      "role": "Student Software Engineer (part-time)",
+      "status": "Acknowledged",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "InstechSol",
+      "category": "Internships",
+      "role": "CMS Intern (paid)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Essenceware Technologies",
+      "category": "Internships",
+      "role": "Flutter Development Intern (paid)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Softwise",
+      "category": "International Opportunities",
+      "role": "QA Automation Engineer, ERP",
+      "status": "Delivery delayed",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Nabrio",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Corvio",
+      "category": "International Opportunities",
+      "role": "LLM Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Hermosso",
+      "category": "Client Projects",
+      "role": "Frontend Developer (project-based)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "So Design Online",
+      "category": "Client Projects",
+      "role": "Frontend Developer (contract/project-based)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "DesignBub",
+      "category": "Client Projects",
+      "role": "WordPress / Webflow Developer (project-based)",
+      "status": "Delivery failed",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Lupyd",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern (Job ID 3)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Steadyworks",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "ByteGurus",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern, Full Stack",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Sujaan Solutions",
+      "category": "Client Projects",
+      "role": "Full-stack Web Developer freelance bench",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Code Prime Group",
+      "category": "Client Projects",
+      "role": "Backend Developer (freelance / contract)",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Proofline",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern – Developer Tools",
+      "status": "Assessment",
+      "date": ""
+    },
+    {
+      "company": "ByteRoots",
+      "category": "Client Projects",
+      "role": "Frontend Expert Pool (freelance)",
+      "status": "Inquiry sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Kamran Creation",
+      "category": "Jobs",
+      "role": "Flutter / Mobile Developer",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Aqvero Technologies",
+      "category": "Internships",
+      "role": "Business Analyst / Developer Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Effective Risk Management",
+      "category": "Internships",
+      "role": "Software Engineering Intern",
+      "status": "Acknowledged",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "DecentraSec",
+      "category": "Internships",
+      "role": "Software Engineering Intern (React and NextJS)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "SnapVibr",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "KWS Technology",
+      "category": "International Opportunities",
+      "role": "Full Stack Web Developer",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Revonix",
+      "category": "Client Projects",
+      "role": "Full-stack web/mobile developer project roster",
+      "status": "Inquiry sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "KWETU Marketing Agency",
+      "category": "International Opportunities",
+      "role": "Web Development & Digital Solutions Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Warke Technologies",
+      "category": "International Opportunities",
+      "role": "Python Junior Developer",
+      "status": "Delivery failed",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Addlly AI",
+      "category": "International Opportunities",
+      "role": "Software Development Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Samcom Technologies",
+      "category": "International Opportunities",
+      "role": "Web Development Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Durowave",
+      "category": "International Opportunities",
+      "role": "Web Developer Intern (Next.js)",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Precision Valves Services",
+      "category": "International Opportunities",
+      "role": "Odoo Web Development Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "BB Group Global",
+      "category": "International Opportunities",
+      "role": "Full Stack Software Developer Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "EM Search Consulting (EMSC)",
+      "category": "International Opportunities",
+      "role": "Web Development Intern",
+      "status": "Sent",
+      "date": "2026-12-30"
+    }
+  ],
+  "clients": [
+    {
+      "company": "Feel Strong Physio Ltd",
+      "category": "Clinics",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Gradans Hardware Ltd",
+      "category": "Retail POS & Inventory",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "MND Dental Clinic Ltd",
+      "category": "Clinics",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Richardsons of Feltham Limited",
+      "category": "Retail POS & Inventory",
+      "status": "Sent",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "BuyIt-Wholesale.com Limited",
+      "category": "Retail POS & Inventory",
+      "status": "On hold",
+      "date": ""
+    },
+    {
+      "company": "Wrexham Physiotherapy and Sports Injuries Clinic Limited",
+      "category": "Clinics",
+      "status": "Sent",
+      "date": "2026-12-30"
+    }
+  ],
+  "metrics": {
+    "opportunities": 84,
+    "applications": 34,
+    "inquiries": 7,
+    "acknowledgments": 3,
+    "interviews": 0,
+    "clientSent": 5,
+    "clientLeads": 6,
+    "clientReplies": 0,
+    "deliveryFailed": 3,
+    "deliveryDelayed": 1,
+    "targets": {
+      "specialist": 30,
+      "general": 30,
+      "activeRequests": 20
+    }
+  },
+  "notice": "Public-safe progress summary. Contact details, private correspondence, evidence links, and notes remain in the private tracker."
+}
