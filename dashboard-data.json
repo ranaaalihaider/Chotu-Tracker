@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T20:42:27.068Z",
+  "updatedAt": "2026-12-30T20:46:41.194Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Working",
-      "summary": "5 specialist pitches sent; 6 leads tracked. Daily target: 30 specialist + 30 general clients; prioritize 20–30 active buyer project requests.",
-      "next": "Research verified demand, prepare tailored proposals; track actual sends."
+      "summary": "16 leads tracked: 5 specialist pitches sent, 4 specialist pitches ready, 7 on hold (6 active marketplace projects). No replies. Daily target 60.",
+      "next": "Send verified ready pitches during business hours; seek free eligible active project routes."
     },
     {
       "name": "Job and internship applications",
@@ -671,6 +671,72 @@
       "category": "Clinics",
       "status": "Sent",
       "date": "2026-12-30"
+    },
+    {
+      "company": "Spartan Flooring Limited",
+      "category": "Retail POS & Inventory",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "Wigmore Dental Practice Ltd",
+      "category": "Clinics",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "City Wood Floors Ltd",
+      "category": "Retail POS & Inventory",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "SK Trade (S&K Property Investments and Improvement Ltd)",
+      "category": "Retail POS & Inventory",
+      "status": "Ready",
+      "date": ""
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "PHP contact form bug repair"
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "Deployment of eight existing websites"
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "Full-stack e-commerce website development"
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "Car rental booking portal"
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "Full-stack web application enhancement"
+    },
+    {
+      "company": "Undisclosed buyer",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "",
+      "role": "Website completion and conversion optimization"
     }
   ],
   "metrics": {
@@ -680,7 +746,7 @@
     "acknowledgments": 3,
     "interviews": 0,
     "clientSent": 5,
-    "clientLeads": 6,
+    "clientLeads": 16,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 1,
