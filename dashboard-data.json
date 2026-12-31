@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T11:32:33.913Z",
+  "updatedAt": "2026-12-31T11:45:14.151Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "90 opportunities tracked; 35 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
+      "summary": "95 opportunities tracked; 37 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -681,6 +681,41 @@
       "role": "Graduate Programme 2027: Software Engineer (Java)",
       "status": "On hold",
       "date": "2026-12-31"
+    },
+    {
+      "company": "DevCity",
+      "category": "Internships",
+      "role": "Software Engineer Intern",
+      "status": "Sent",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Sent Bio",
+      "category": "Internships",
+      "role": "QA Intern",
+      "status": "Sent",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "DeepTrics",
+      "category": "Internships",
+      "role": "Full Stack Developer Intern",
+      "status": "On hold",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Nexorlio",
+      "category": "International Opportunities",
+      "role": "Software Developer Intern",
+      "status": "On hold",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "NeoFelis Labs",
+      "category": "International Opportunities",
+      "role": "Software Engineering Intern (INT-03)",
+      "status": "Researching",
+      "date": "2026-12-31"
     }
   ],
   "clients": [
@@ -850,8 +885,8 @@
     }
   ],
   "metrics": {
-    "opportunities": 90,
-    "applications": 35,
+    "opportunities": 95,
+    "applications": 37,
     "inquiries": 7,
     "acknowledgments": 3,
     "interviews": 0,
