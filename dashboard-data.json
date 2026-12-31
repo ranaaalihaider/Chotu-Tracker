@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T16:03:45.133Z",
+  "updatedAt": "2026-12-31T16:14:47.412Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "96 opportunities tracked; 37 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
+      "summary": "97 opportunities tracked; 37 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -723,6 +723,13 @@
       "role": "DevOps Internship",
       "status": "Ready",
       "date": "2026-12-31"
+    },
+    {
+      "company": "Databricks",
+      "category": "International Opportunities",
+      "role": "Software Engineer – New Grad (2027 Start)",
+      "status": "Researching",
+      "date": "2026-12-31"
     }
   ],
   "clients": [
@@ -919,7 +926,7 @@
     }
   ],
   "metrics": {
-    "opportunities": 96,
+    "opportunities": 97,
     "applications": 37,
     "inquiries": 7,
     "acknowledgments": 3,
