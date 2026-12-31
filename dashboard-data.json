@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T05:01:22.480Z",
+  "updatedAt": "2026-12-31T05:17:18.729Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "89 opportunities tracked; 35 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
+      "summary": "90 opportunities tracked; 35 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -245,8 +245,8 @@
       "company": "Diverta",
       "category": "International Opportunities",
       "role": "Global Full-Stack Internship 2027",
-      "status": "Researching",
-      "date": "2026-12-30"
+      "status": "Closed",
+      "date": "2026-12-31"
     },
     {
       "company": "HENNGE",
@@ -674,6 +674,13 @@
       "role": "React / Next.js Developer Intern",
       "status": "Researching",
       "date": "2026-12-31"
+    },
+    {
+      "company": "Revolut",
+      "category": "International Opportunities",
+      "role": "Graduate Programme 2027: Software Engineer (Java)",
+      "status": "On hold",
+      "date": "2026-12-31"
     }
   ],
   "clients": [
@@ -811,7 +818,7 @@
     }
   ],
   "metrics": {
-    "opportunities": 89,
+    "opportunities": 90,
     "applications": 35,
     "inquiries": 7,
     "acknowledgments": 3,
