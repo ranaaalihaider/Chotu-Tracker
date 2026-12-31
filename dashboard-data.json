@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T21:59:46.277Z",
+  "updatedAt": "2026-12-31T22:17:12.875Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -48,6 +48,12 @@
       "name": "Private task",
       "status": "Completed",
       "summary": "Private details remain in the private dashboard.",
+      "next": "See private dashboard."
+    },
+    {
+      "name": "Private task",
+      "status": "Working",
+      "summary": "Private work in progress.",
       "next": "See private dashboard."
     }
   ],
