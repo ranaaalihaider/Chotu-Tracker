@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T06:14:49.637Z",
+  "updatedAt": "2026-12-31T06:32:26.812Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Working",
-      "summary": "21 leads tracked: 5 specialist pitches sent, 9 ready and 7 on hold including 6 active project requests. No replies. Daily target 60.",
+      "summary": "24 leads tracked: 5 specialist pitches sent, 11 ready and 8 on hold including 6 active project requests. No replies. Daily target 60.",
       "next": "Send verified pitches during business hours; seek eligible active project routes."
     },
     {
@@ -815,6 +815,24 @@
       "category": "Other Software & Website Clients",
       "status": "Ready",
       "date": "2026-12-31"
+    },
+    {
+      "company": "A Mackie Physiotherapy Limited",
+      "category": "Clinics",
+      "status": "Ready",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "T.J. Plant Limited",
+      "category": "Other Software & Website Clients",
+      "status": "Ready",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Cherry & White Hire (Glostools Ltd)",
+      "category": "Other Software & Website Clients",
+      "status": "On hold",
+      "date": "2026-12-31"
     }
   ],
   "metrics": {
@@ -824,7 +842,7 @@
     "acknowledgments": 3,
     "interviews": 0,
     "clientSent": 5,
-    "clientLeads": 21,
+    "clientLeads": 24,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 2,
