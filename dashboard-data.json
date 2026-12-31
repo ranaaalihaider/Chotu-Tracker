@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T14:17:38.039Z",
+  "updatedAt": "2026-12-31T14:36:33.174Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Needs your input",
-      "summary": "28 leads: 14 initial sends attempted, 13 without known delivery failure, 1 delivery failed, 2 ready and 12 held including 10 active project requests. No replies. Daily target 60.",
+      "summary": "30 leads: 15 initial sends attempted, 14 without known delivery failure, 1 delivery failed, 2 ready and 13 held including 11 active project requests. No replies. Daily target 60.",
       "next": "Continue free source research and verified outreach; some proposals need owner input."
     },
     {
@@ -903,6 +903,19 @@
       "status": "On hold",
       "date": "2026-12-31",
       "role": "Spanish website buildout and accessibility review"
+    },
+    {
+      "company": "Leader Pro Ltd",
+      "category": "Retail POS & Inventory",
+      "status": "Sent",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Mise en Place Catering Personnel Services Ltd",
+      "category": "Active Project Requests",
+      "status": "On hold",
+      "date": "2026-12-31",
+      "role": "Strapi website updates"
     }
   ],
   "metrics": {
@@ -911,8 +924,8 @@
     "inquiries": 7,
     "acknowledgments": 3,
     "interviews": 0,
-    "clientSent": 13,
-    "clientLeads": 28,
+    "clientSent": 14,
+    "clientLeads": 30,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 2,
