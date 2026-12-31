@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T22:32:31.346Z",
+  "updatedAt": "2026-12-31T22:46:19.724Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Needs your input",
-      "summary": "33 leads: 15 initial sends attempted, 14 without known delivery failure, 1 delivery failed, 3 ready and 15 held including 11 active project requests. No replies. Daily target 60.",
+      "summary": "34 leads: 15 initial sends attempted, 14 without known delivery failure, 1 delivery failed, 3 ready and 16 held including 11 active project requests. No replies. Daily target 60.",
       "next": "Continue free source research and verified outreach; some proposals need owner input."
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "name": "Private task",
-      "status": "Working",
-      "summary": "Private work in progress.",
+      "status": "Completed",
+      "summary": "Private details remain in the private dashboard.",
       "next": "See private dashboard."
     }
   ],
@@ -949,6 +949,12 @@
       "category": "Clinics",
       "status": "On hold",
       "date": "2026-12-31"
+    },
+    {
+      "company": "Teifi Valley Building Supplies Limited",
+      "category": "Retail POS & Inventory",
+      "status": "On hold",
+      "date": "2026-12-31"
     }
   ],
   "metrics": {
@@ -958,7 +964,7 @@
     "acknowledgments": 3,
     "interviews": 0,
     "clientSent": 14,
-    "clientLeads": 33,
+    "clientLeads": 34,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 2,
