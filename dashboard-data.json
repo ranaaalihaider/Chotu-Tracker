@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T04:32:09.397Z",
+  "updatedAt": "2027-01-01T04:46:02.438Z",
   "tasks": [
     {
       "name": "International client outreach",
       "status": "Needs your input",
-      "summary": "35 leads: 15 initial sends attempted, 14 without known delivery failure, 1 delivery failed, 3 ready and 17 held including 11 active project requests. No replies. Daily target 60.",
+      "summary": "36 leads: 15 initial sends attempted, 14 without known delivery failure, 1 delivery failed, 3 ready and 18 held including 11 active project requests. No replies. Daily target 60.",
       "next": "Continue free source research and verified outreach; some proposals need owner input."
     },
     {
@@ -988,6 +988,12 @@
       "category": "Clinics",
       "status": "On hold",
       "date": "2027-01-01"
+    },
+    {
+      "company": "Ashwood Builders Merchant Ltd",
+      "category": "Retail POS & Inventory",
+      "status": "On hold",
+      "date": "2027-01-01"
     }
   ],
   "metrics": {
@@ -997,7 +1003,7 @@
     "acknowledgments": 3,
     "interviews": 0,
     "clientSent": 14,
-    "clientLeads": 35,
+    "clientLeads": 36,
     "clientReplies": 0,
     "deliveryFailed": 3,
     "deliveryDelayed": 2,
