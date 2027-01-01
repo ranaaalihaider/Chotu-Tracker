@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T08:45:00.471Z",
+  "updatedAt": "2027-01-01T09:02:29.236Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "100 opportunities tracked; 40 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
+      "summary": "101 opportunities tracked; 40 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -763,6 +763,13 @@
       "role": "Frontend Developer Intern",
       "status": "Sent",
       "date": "2027-01-01"
+    },
+    {
+      "company": "Rakuten Group",
+      "category": "International Opportunities",
+      "role": "AI Engineer – 2028 Graduate Engineering",
+      "status": "Researching",
+      "date": "2027-01-01"
     }
   ],
   "clients": [
@@ -1003,7 +1010,7 @@
     }
   ],
   "metrics": {
-    "opportunities": 100,
+    "opportunities": 101,
     "applications": 40,
     "inquiries": 7,
     "acknowledgments": 3,
