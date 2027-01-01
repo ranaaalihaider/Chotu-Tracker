@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T11:16:15.561Z",
+  "updatedAt": "2027-01-01T11:32:53.570Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "102 opportunities tracked; 40 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
+      "summary": "104 opportunities tracked; 41 formal applications and 7 inquiries without known delivery issues, 3 acknowledgments, no interviews. Three failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -777,6 +777,20 @@
       "role": "Summer Student Programme 2027 – IT",
       "status": "Researching",
       "date": "2027-01-01"
+    },
+    {
+      "company": "Orbinora Technologies",
+      "category": "Internships",
+      "role": "Software Engineer Intern (MERN / Next.js)",
+      "status": "On hold",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "IntelSQ",
+      "category": "International Opportunities",
+      "role": "ISQ Vibe Coding Industry Internship – Web Developer Intern",
+      "status": "Sent",
+      "date": "2027-01-01"
     }
   ],
   "clients": [
@@ -1023,8 +1037,8 @@
     }
   ],
   "metrics": {
-    "opportunities": 102,
-    "applications": 40,
+    "opportunities": 104,
+    "applications": 41,
     "inquiries": 7,
     "acknowledgments": 3,
     "interviews": 0,
