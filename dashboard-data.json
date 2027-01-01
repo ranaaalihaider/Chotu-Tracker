@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T00:46:32.258Z",
+  "updatedAt": "2027-01-01T01:36:17.363Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -43,6 +43,12 @@
       "status": "Stopped",
       "summary": "Stopped at owner request.",
       "next": "No further action."
+    },
+    {
+      "name": "Private task",
+      "status": "Completed",
+      "summary": "Private details remain in the private dashboard.",
+      "next": "See private dashboard."
     },
     {
       "name": "Private task",
