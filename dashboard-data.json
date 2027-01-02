@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T03:45:52.829Z",
+  "updatedAt": "2027-01-02T04:02:53.945Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "106 opportunities tracked; 41 formal applications and 7 inquiries without known delivery issues, 3 employer acknowledgments, no interviews. Three failed and three delayed deliveries.",
+      "summary": "106 opportunities tracked; 41 formal applications and 7 inquiries without known delivery issues, 3 employer acknowledgments, no interviews. Four failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -460,7 +460,7 @@
       "company": "Softwise",
       "category": "International Opportunities",
       "role": "QA Automation Engineer, ERP",
-      "status": "Delivery delayed",
+      "status": "Delivery failed",
       "date": "2026-12-30"
     },
     {
@@ -1083,8 +1083,8 @@
     "clientSent": 14,
     "clientLeads": 42,
     "clientReplies": 0,
-    "deliveryFailed": 3,
-    "deliveryDelayed": 3,
+    "deliveryFailed": 4,
+    "deliveryDelayed": 2,
     "targets": {
       "specialist": 30,
       "general": 30,
