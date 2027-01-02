@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T11:29:53.886Z",
+  "updatedAt": "2027-01-02T11:46:02.044Z",
   "tasks": [
     {
       "name": "International client outreach",
@@ -11,7 +11,7 @@
     {
       "name": "Job and internship applications",
       "status": "Working",
-      "summary": "107 opportunities tracked; 41 formal applications and 7 inquiries without known delivery issues, 3 employer acknowledgments, no interviews. Four failed and two delayed deliveries.",
+      "summary": "108 opportunities tracked; 41 formal applications and 7 inquiries without known delivery issues, 3 employer acknowledgments, no interviews. Four failed and two delayed deliveries.",
       "next": "Review targeted roles and monitor replies and delivery."
     },
     {
@@ -812,6 +812,13 @@
       "role": "Software Engineer, New Grad",
       "status": "Researching",
       "date": "2027-01-02"
+    },
+    {
+      "company": "Loop",
+      "category": "International Opportunities",
+      "role": "2027 New Grad AI Software Engineer (NY)",
+      "status": "On hold",
+      "date": "2027-01-02"
     }
   ],
   "clients": [
@@ -1089,7 +1096,7 @@
     }
   ],
   "metrics": {
-    "opportunities": 107,
+    "opportunities": 108,
     "applications": 41,
     "inquiries": 7,
     "acknowledgments": 3,
